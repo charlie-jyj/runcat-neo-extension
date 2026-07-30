@@ -1,0 +1,13 @@
+# 세션 키는 원래 ~/.claude-usage-session(레포 밖)에 저장되지만, 혹시라도
+# 레포 안에 실수로 만들어질 경우를 대비한 방어적 배제
+.claude-usage-session
+*.session
+*.session.local
+
+# 런타임 산출물 — 매 실행마다 바뀌는 생성 파일, 소스 아님
+data/*.json
+data/*.log
+!data/.gitkeep
+
+# macOS
+.DS_Store

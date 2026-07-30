@@ -1,0 +1,10 @@
+# ~/.claude-usage-session
+# 1) 이 파일을 그대로 ~/.claude-usage-session 으로 복사
+# 2) 아래 두 값을 실제 값으로 교체
+# 3) chmod 600 ~/.claude-usage-session   (본인만 읽기 가능하게)
+#
+# SESSION_KEY: claude.ai 쿠키의 sessionKey 값 (sk-ant-sid01-... 로 시작)
+# ORG_ID:      claude.ai 쿠키의 lastActiveOrg 값
+
+SESSION_KEY=""
+ORG_ID=""

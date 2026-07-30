@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.yujin.claude-usage-runcat</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/yujin/runcat-neo-extension/scripts/claude-usage-to-runcat.sh</string>
+    </array>
+
+    <!-- Run immediately on load (login/reboot) -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Then every 3600s (1 hour) -->
+    <key>StartInterval</key>
+    <integer>3600</integer>
+
+    <!-- Don't pile up runs if the Mac was asleep -->
+    <key>ThrottleInterval</key>
+    <integer>60</integer>
+
+    <key>StandardOutPath</key>
+    <string>/Users/yujin/runcat-neo-extension/data/launchd.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/yujin/runcat-neo-extension/data/launchd.err.log</string>
+
+    <key>ProcessType</key>
+    <string>Background</string>
+</dict>
+</plist>
